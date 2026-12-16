@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renata Water</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#0b5d7a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+  body { margin: 0; padding: 32px 20px; font-family: system-ui, Arial, sans-serif; text-align: center; background: #f2f5f7; color: #14232d; }
+  img { width: 96px; height: 96px; border-radius: 20px; }
+  h1 { font-size: 22px; }
+  a { display: block; max-width: 320px; margin: 20px auto; padding: 15px; border-radius: 10px; background: #0b5d7a; color: #fff; font-size: 18px; text-decoration: none; }
+  p { max-width: 360px; margin: 10px auto; line-height: 1.5; }
+</style>
+</head>
+<body>
+<img src="icon-192.png" alt="">
+<h1>Century Renata Water Log</h1>
+<a id="open" href="https://script.google.com/macros/s/AKfycbz116G_sQQpACYwX0gSgG5gQtZ44as8YzCigWDKuUGHb_Px3Lybyo9BwlthdxMB_r3eAQ/exec">Open the app</a>
+<p><b>To add this icon to your phone</b></p>
+<p>Android (Chrome): tap &#8942;, then "Add to Home screen".</p>
+<p>iPhone (Safari): tap Share, then "Add to Home Screen".</p>
+<script>
+  // When started from the home screen icon, go straight to the app
+  if (window.matchMedia('(display-mode: standalone)').matches || navigator.standalone) {
+    location.replace(document.getElementById('open').href);
+  }
+</script>
+</body>
+</html>
